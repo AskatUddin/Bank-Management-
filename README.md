@@ -1,1 +1,3 @@
-https://github.com/AskatUddin/Bank-Management
+ https://askatuddin.github.io/Bank-Management-Project/
+ 
+
